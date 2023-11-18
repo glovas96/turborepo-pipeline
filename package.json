@@ -1,0 +1,12 @@
+{
+  "name": "turborepo-pipeline",
+  "private": true,
+  "packageManager": "pnpm@7.33.7",
+  "scripts": {
+    "build": "turbo run build",
+    "build:force": "turbo run build --force"
+  },
+  "devDependencies": {
+    "turbo": "1.10.16"
+  }
+}
